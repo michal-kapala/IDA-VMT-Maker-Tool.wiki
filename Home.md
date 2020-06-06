@@ -1,0 +1,1 @@
+To make a vmt structure that can be added to IDA's Local Types, copy the memory block containing the functions, save it in .txt, type in its path and name the structure :)
